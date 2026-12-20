@@ -10,20 +10,26 @@
 </head>
 
 <body>
-<header>
-        <h1>Portfolio Aditya Rahman</h1>
-    <!-- Navigation Bar -->
-    <nav class="navbar">
-        <a href="#" class="nav-logo">Adit</a>
-        <ul class="nav-menu">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skill">Skill</a></li>
-            <li><a href="#project">Project</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-    </nav>
+<header class="site-header">
+    <nav class="navbar" aria-label="Navigasi utama">
+      <a href="#hero" class="nav-logo">Adit<span>.</span></a>
 
+      <!-- Hamburger CSS-only -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true" />
+      <label for="nav-toggle" class="nav-burger" aria-label="Buka menu navigasi">
+        <span></span><span></span><span></span>
+      </label>
+
+      <ul class="nav-menu">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  
     <!-- Hero Section -->
     <section id="hero">
         <h3>Welcome to My Website</h3>
