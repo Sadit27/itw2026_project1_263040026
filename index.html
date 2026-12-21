@@ -130,11 +130,34 @@
       </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact">
-        <h3>Contact Me</h3>
-        <p>Hubungi saya melalui kontak berikut.
-        </p>
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section contact">
+      <h2>Contact</h2>
+      <div class="contact-wrapper">
+        <form class="contact-form" action="https://formspree.io/f/placeholder" method="POST" novalidate>
+          <div class="form-group">
+            <label for="nama">Nama</label>
+            <input type="text" id="nama" name="nama" placeholder="Nama lengkap kamu" required autocomplete="name" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="email@contoh.com" required autocomplete="email" />
+          </div>
+          <div class="form-group">
+            <label for="pesan">Pesan</label>
+            <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis pesanmu di sini..." required autocomplete="off"></textarea>
+          </div>
+          <button type="submit" class="btn">Kirim Pesan</button>
+        </form>
+        <div class="contact-info">
+          <p>Atau hubungi saya lewat:</p>
+          <ul>
+            <li><a href="mailto:aditya@email.com">aditya@email.com</a></li>
+            <li><a href="https://github.com/adityarahman" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://linkedin.com/in/adityarahman" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
     </section>
 
 </body>
