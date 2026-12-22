@@ -1,0 +1,41 @@
+:root {
+  --clr-bg: #0f172a;
+  --clr-surface: #1e293b;
+  --clr-primary: #38bdf8;
+  --clr-primary-dark: #0ea5e9;
+  --clr-text: #e2e8f0;
+  --clr-text-muted: #94a3b8;
+  --clr-border: #334155;
+  --font-sans: 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'Courier New', monospace;
+  --radius: 0.75rem;
+  --transition: 200ms ease;
+  --nav-h: 64px;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--nav-h);
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--clr-bg);
+  color: var(--clr-text);
+  line-height: 1.7;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--clr-primary);
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
