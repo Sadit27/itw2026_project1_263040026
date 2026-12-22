@@ -39,3 +39,15 @@ a {
 ul {
   list-style: none;
 }
+
+.hero {
+  min-height: calc(100vh - var(--nav-h));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 3rem;
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+  animation: fadeSlideUp 0.7s ease both;
+}
+
