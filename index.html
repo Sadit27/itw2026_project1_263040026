@@ -1,18 +1,22 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio Aditya Rahman</title>
-    <link rel="icon" href="img/favicon.svg" type="image/" />
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Portfolio pribadi Aditya Rahman — mahasiswa Teknik Informatika Universitas Pasundan." />
+  <title>Portfolio — Aditya Rahman</title>
+  <link rel="icon" href="img/logo.webp" type="image/webp" />
+  <link rel="stylesheet" href="coba.css" />
 </head>
 
 <body>
-<header class="site-header">
+
+  <!-- ===== HEADER & NAV ===== -->
+  <header class="site-header">
     <nav class="navbar" aria-label="Navigasi utama">
-      <a href="#hero" class="nav-logo">Adit</a>
+      <a href="#hero" class="nav-logo">Adit<span>.</span></a>
 
       <!-- Hamburger CSS-only -->
       <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true" />
@@ -30,59 +34,67 @@
     </nav>
   </header>
 
+  <main>
 
-<main>
-
-        <!-- ===== HERO ===== -->
+    <!-- ===== HERO ===== -->
     <section id="hero" class="section hero">
       <div class="hero-text">
         <h1>Aditya Rahman</h1>
-        <p class="tagline">Mahasiswa Teknik Informatika &amp; Web Enthusiast</p>
+        <p class="tagline">"Terwujud Tidak Terwujud Tetaplah Bersujud"</p>
         <a href="#projects" class="btn">Lihat Proyek Saya</a>
       </div>
       <div class="hero-media">
-        <img src="img/profil.webp" alt="Foto profil" width="320" height="320" />
+        <img src="img/pp.webp" alt="Foto profil Aditya Rahman dengan latar netral" width="320" height="320" />
       </div>
     </section>
 
-     <!-- ===== ABOUT ===== -->
+    <!-- ===== ABOUT ===== -->
     <section id="about" class="section about">
       <h2>About Me</h2>
-      <div class="about1">
+      <div class="about-grid">
         <div class="about-text">
-          <p>Halo! Saya <strong>Aditya Rahman</strong>, mahasiswa Teknik Informatika di Universitas Pasundan angkatan 2026. Saya tertarik pada dunia pengembangan web, khususnya di sisi front-end.</p>
-          <p>Tujuan saya adalah menjadi developer yang mampu membangun produk digital yang bermanfaat dan mudah digunakan oleh semua orang.</p>
+          <p>Halo! Saya <strong>Aditya Rahman</strong>, mahasiswa Teknik Informatika di Universitas Pasundan angkatan
+            2026.</p>
+          <p>Saya senang mempelajari hal-hal baru, mencoba berbagai teknologi, dan mengembangkan kemampuan dalam membuat
+            website. Saya memiliki pengalaman menggunakan HTML, CSS, JavaScript, dan Laravel dalam beberapa proyek
+            yang pernah saya kerjakan.</p>
+          <p>Bagi saya, setiap proyek adalah kesempatan untuk belajar, berkembang, dan meningkatkan kemampuan.</p>
         </div>
-        <ul class="about2">
+        <ul class="about-facts">
           <li><strong>Universitas</strong> Universitas Pasundan</li>
           <li><strong>Jurusan</strong> Teknik Informatika</li>
-          <li><strong>Minat</strong> Web Dev, UI/UX,</li>
+          <li><strong>Hobi</strong> Berenang</li>
           <li><strong>Lokasi</strong> Bandung, Indonesia</li>
         </ul>
       </div>
     </section>
 
-   <!-- ===== SKILLS ===== -->
+    <!-- ===== SKILLS ===== -->
     <section id="skills" class="section skills">
       <h2>Skills</h2>
       <div class="skills-grid">
         <article class="skill-card">
-          <img src="img/icon-html.svg" alt="Ikon HTML5" width="40" height="40" />
-          <h3>HTML</h3>
+          <img src="img/html.webp" alt="Ikon HTML5" width="40" height="40" />
+          <h3>HTML5</h3>
           <p>Markup semantik &amp; aksesibilitas</p>
         </article>
         <article class="skill-card">
-          <img src="img/icon-css.svg" alt="Ikon CSS3" width="40" height="40" />
-          <h3>CSS</h3>
+          <img src="img/css.webp" alt="Ikon CSS3" width="40" height="40" />
+          <h3>CSS3</h3>
           <p>Flexbox, Grid, animasi, responsif</p>
         </article>
         <article class="skill-card">
-          <img src="img/icon-js.svg" alt="Ikon JavaScript" width="40" height="40" />
+          <img src="img/js.webp" alt="Ikon JavaScript" width="40" height="40" />
           <h3>JavaScript</h3>
           <p>DOM manipulation, ES6+</p>
         </article>
         <article class="skill-card">
-          <img src="img/icon-laravel.svg" alt="Ikon Laravel" width="40" height="40" />
+          <img src="img/php.webp" alt="Ikon PHP" width="40" height="40" />
+          <h3>PHP</h3>
+          <p>Server-side scripting dasar</p>
+        </article>
+        <article class="skill-card">
+          <img src="img/laravel.webp" alt="Ikon Laravel" width="40" height="40" />
           <h3>Laravel</h3>
           <p>Framework PHP MVC</p>
         </article>
@@ -94,27 +106,29 @@
       <h2>Projects</h2>
       <div class="projects-grid">
         <article class="project-card">
-          <img src="img/project-1.webp" alt="Tampilan" width="400" height="225" />
+          <img src="img/project1.webp" alt="Tampilan website studi kasus ITW" width="400"
+            height="225" />
           <div class="project-info">
-            <h3> Website</h3>
-            <p>Website manajemen tugas sederhana menggunakan HTML, CSS,</p>
-            <a href="#" class="btn btn-sm">Lihat Proyek</a>
+            <h3>Studi Kasus Tugas ITW</h3>
+            <p>Website Tentang Bio Profile Artis/Streamer.</p>
+            <a href="https://sadit27.github.io/itw2026_263040026/wpubelajarweb/12-studi-kasus/" class="btn btn-sm">Lihat Proyek</a>
           </div>
         </article>
         <article class="project-card">
-          <img src="img/project-2.webp" alt="Tampilan halaman" width="400" height="225" />
+          <img src="img/project2.webp" alt="Tampilan aplikasi Habit Tracker" width="400" height="225" />
           <div class="project-info">
-            <h3>Landing Page </h3>
-            <p></p>
-            <a href="#" class="btn btn-sm">Lihat Proyek</a>
+            <h3>Habit Tracker</h3>
+            <p>Aplikasi Menulis Kegiatan Harian</p>
+            <a href="https://sadit27.github.io/habit-tracker/" class="btn btn-sm">Lihat Proyek</a>
           </div>
         </article>
         <article class="project-card">
-          <img src="img/project-3.webp" alt="Tampilan sistem manajemen E-Mading berbasis Laravel" width="400" height="225" />
+          <img src="img/project3.webp" alt="Tampilan aplikasi live score" width="400"
+            height="225" />
           <div class="project-info">
-            <h3>E-Mading</h3>
-            <p>Aplikasi CRUD manajemen E-Mading menggunakan Laravel &amp; MySQL.</p>
-            <a href="#" class="btn btn-sm">Lihat Proyek</a>
+            <h3>Live Score</h3>
+            <p>Aplikasi tampilan live score pertandingan sepak bola.</p>
+            <a href="https://amazonalex27.github.io/livescore/" class="btn btn-sm">Lihat Proyek</a>
           </div>
         </article>
       </div>
@@ -123,23 +137,40 @@
     <!-- ===== CONTACT ===== -->
     <section id="contact" class="section contact">
       <h2>Contact</h2>
+      <div class="contact-wrapper">
+        <form class="contact-form" action="https://formspree.io/f/xpprboon" method="POST" novalidate>
+          <div class="form-group">
+            <label for="nama">Nama</label>
+            <input type="text" id="nama" name="nama" placeholder="Nama lengkap kamu" required autocomplete="name" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="email@contoh.com" required autocomplete="email" />
+          </div>
+          <div class="form-group">
+            <label for="pesan">Pesan</label>
+            <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis pesanmu di sini..." required
+              autocomplete="off"></textarea>
+          </div>
+          <button type="submit" class="btn">Kirim Pesan</button>
+        </form>
         <div class="contact-info">
           <p>Atau hubungi saya lewat:</p>
           <ul>
-            <li><a href="mailto:aditya@email.com">aditya@email.com</a></li>
-            <li><a href="https://github.com/adityarahman" target="_blank" rel="noopener">GitHub</a></li>
-            <li><a href="https://linkedin.com/in/adityarahman" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="mailto:adityarahman3003@email.com">aditya@email.com</a></li>
+            <li><a href="https://github.com/Sadit27" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://wa.me/6281321558218" target="_blank" rel="noopener">Whatsapp</a></li>
+            <li><a href="https://instagram.com/adityrhmnn_" target="_blank" rel="noopener">Instagram</a></li>
           </ul>
         </div>
       </div>
     </section>
 
-</main>
+  </main>
 
-
- <!-- ===== FOOTER ===== -->
+  <!-- ===== FOOTER ===== -->
   <footer class="site-footer">
-    <p>&copy; 2025 Aditya Rahman</p>
+    <p>&copy; 2026 Aditya Rahman</p>
   </footer>
 
 </body>
