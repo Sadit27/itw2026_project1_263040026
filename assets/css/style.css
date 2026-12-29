@@ -348,6 +348,8 @@ ul {
   border-radius: var(--radius);
   overflow: hidden;
   transition: transform var(--transition), box-shadow var(--transition);
+  display: flex;
+  flex-direction: column;
 }
 
 .project-card:hover {
@@ -363,6 +365,9 @@ ul {
 
 .project-info {
   padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
 }
 
 .project-info h3 {
@@ -374,6 +379,7 @@ ul {
   font-size: 0.875rem;
   color: var(--clr-text-muted);
   margin-bottom: 1rem;
+  flex: 1;
 }
 
 /* ===========================
