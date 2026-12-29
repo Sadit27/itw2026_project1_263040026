@@ -101,17 +101,3 @@ ul {
   box-shadow: 0 0 0 8px color-mix(in srgb, var(--clr-primary) 20%, transparent);
 }
 
-.about1 {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  align-items: start;
-}
-
-.about2 {
-  display: flex;
-  flex-direction: column;
-  background: var(--clr-surface);
-  padding: 1.5rem;
-  border-radius: var(--radius);
-  border: 1px solid var(--clr-border);
-}
